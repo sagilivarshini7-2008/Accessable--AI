@@ -1,0 +1,6 @@
+streamlit
+playwright
+pandas
+python-dotenv
+google-genai
+reportlab
