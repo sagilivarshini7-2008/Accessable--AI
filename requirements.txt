@@ -1,6 +1,7 @@
 streamlit
-playwright
 pandas
+plotly
+playwright
 python-dotenv
 google-genai
 reportlab
